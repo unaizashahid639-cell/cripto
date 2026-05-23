@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NextGen Crypto Trade - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- Animated 3D Background Container -->
+    <div id="vanta-bg"></div>
+
+    <div class="auth-wrapper">
+        <div class="auth-header">
+            <h1>Welcome Back</h1>
+            <p>Enter your details to access your crypto portfolio</p>
+        </div>
+
+        <!-- Telegram Auto Login Mock Box -->
+        <div class="telegram-box" id="telegramBox">
+            <img id="tg_photo" src="" alt="Avatar" class="tg-avatar">
+            <div class="tg-info">
+                <p><strong>Name:</strong> <span id="tg_name"></span></p>
+                <p><strong>Username:</strong> @<span id="tg_username"></span></p>
+                <p class="hidden"><strong>ID:</strong> <span id="tg_id"></span></p>
+            </div>
+        </div>
+
+        <form onsubmit="return handleLogin(event)">
+            <div class="form-group">
+                <label for="mobile">Mobile Number</label>
+                <input type="number" id="mobile" class="form-control" placeholder="Enter mobile number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" class="form-control" placeholder="Enter password" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Secure Login
+            </button>
+        </form>
+
+        <div class="auth-links">
+            <a href="forgot-password.html" class="muted-link">Forgot Password?</a>
+            <div style="margin-top: 1rem;">
+                <span class="muted-link">New Customer?</span> 
+                <a href="register.html">Register Now</a>
+            </div>
+            <div style="margin-top: 1.5rem; text-align: center;">
+                <a href="tedtrade_app.apk" download class="btn btn-secondary btn-download" style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download" viewBox="0 0 16 16">
+                      <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+                      <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+                    </svg>
+                    Download APK
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vanta.js 3D Background Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+
+    <!-- Telegram SDK -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
